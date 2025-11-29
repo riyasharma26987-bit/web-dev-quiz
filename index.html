@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Online Test Platform</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <section id="landing" class="card card-large active">
+      <div class="card-header">
+        <h1>Online Test Platform</h1>
+        <p>Test your understanding of HTML, CSS and JavaScript fundamentals.</p>
+      </div>
+         <div class="card-body">
+    <div class="author-tag">
+      Created by: <strong>Riya Sharma</strong>
+    </div>
+      <div class="card-body">
+        <h2 class="headline">Ready to Test Your Skills?</h2>
+
+
+        <p class="description">
+          This online test contains 15 randomly selected questions on HTML, CSS and JavaScript. 
+  You have 20 minutes to complete all questions. Each question has one correct answer; 
+  use the Next and Previous buttons to navigate and change your choices before submitting. 
+  At the end you’ll see your score, percentage and whether you passed the required score.
+        </p>
+
+        <div class="stats-row">
+          <div class="stat-box">
+            <div class="stat-value" id="stat-questions">15</div>
+            <div class="stat-label">Questions</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-value">20</div>
+            <div class="stat-label">Minutes</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-value stat-green">80%</div>
+            <div class="stat-label">Pass Score</div>
+          </div>
+        </div>
+
+        <button id="start-btn" class="btn primary">Start Test</button>
+      </div>
+    </section>
+
+    <!-- Quiz Card -->
+    <section id="quiz" class="card hidden">
+      <div class="quiz-top">
+        <div id="quiz-title">Web Dev MCQ Quiz</div>
+        <div id="timer">20:00</div>
+      </div>
+
+      <div class="quiz-meta">
+        <span id="question-counter"></span>
+        <span id="progress-text"></span>
+      </div>
+
+      <h2 id="question-text" class="question-text"></h2>
+
+      <div id="options" class="options-list"></div>
+
+      <div class="quiz-controls">
+        <button id="prev-btn" class="btn secondary" disabled>Previous</button>
+        <button id="next-btn" class="btn primary">Next</button>
+      </div>
+
+      <button id="submit-btn" class="btn danger full-width hidden">Submit Test</button>
+    </section>
+
+    <!-- Result Card -->
+    <section id="result" class="card hidden">
+      <div class="card-header">
+        <h1>Test Completed</h1>
+        <p>Your performance summary</p>
+      </div>
+
+      <div class="card-body">
+        <h2 id="result-headline" class="headline"></h2>
+        <p id="result-desc" class="description"></p>
+
+        <div class="stats-row">
+          <div class="stat-box">
+            <div class="stat-value" id="res-total"></div>
+            <div class="stat-label">Total Questions</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-value stat-green" id="res-correct"></div>
+            <div class="stat-label">Correct</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-value" id="res-percent"></div>
+            <div class="stat-label">Score</div>
+          </div>
+        </div>
+
+        <button id="restart-btn" class="btn primary">Take Test Again</button>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
